@@ -42,3 +42,6 @@ button{
 button:hover{
     background:#217dbb;
 }
+input,textarea{
+    width:300px;
+}
