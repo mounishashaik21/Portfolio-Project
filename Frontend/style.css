@@ -1,47 +1,49 @@
 *{
-    margin:0;
+    margin:11;
     box-sizing:border-box;
 }
-
 body{
     font-family: Arial, sans-serif;
     background-color:#f4f6fb;
     color:#333;
 }
-
 header{
     text-align:center;
     background:#2c3e50;
     color:white;
 }
-
+nav{
+    background:lavender;
+}
+nav a{
+    color:black;
+}
+nav a:hover{
+    color:#3498db;
+}
 section{
     margin-top:20px;
 }
-
 h1,h2{
     margin-bottom:10px;
 }
-
 ul{
     list-style-type:disc;
     margin-left:20px;
 }
-
 li{
     margin:5px 0;
 }
-
 button{
     background:#3498db;
-    color:white;
+    color:black;
     border:none;
     cursor:pointer;
 }
-
 button:hover{
-    background:#217dbb;
+    background:#21b8bb;
 }
 input,textarea{
-    width:300px;
+    width:500px;
+    height:70px;
 }

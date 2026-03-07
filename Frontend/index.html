@@ -1,28 +1,28 @@
 <!DOCTYPE html>
 <html>
-
 <head>
     <title>MOUNISHA Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-   
+    <link rel="stylesheet" href="style.css">   
 </head>
-
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+</nav>
 <body>
-
     <header>
         <h1>MOUNISHA Portfolio</h1>
-        <p>ASPiring web Developer</p>
+        <p>Aspiring web Developer</p>
     </header>
-
     <section>
         <h2>About Me</h2>
         <p>
             I am learning Web Development. I know HTML, CSS, JavaScript and GitHub.
             I am passionate about building websites and improving my coding skills.
-        </p>
-       
+        </p>  
     </section>
-
     <section>
         <h2>My Skills</h2>
         <ul>
@@ -30,42 +30,44 @@
             <li>CSS</li>
             <li>JavaScript</li>
             <li>Git & GitHub</li>
-        </ul>
-        
+        </ul>   
     </section>
-
     <section>
         <h2>My Projects</h2>
         <ul>
             <li>Portfolio Website</li>
             <li>Login Page Design</li>
             <li>Simple Calculator</li>
-        </ul>
-      
+        </ul>      
     </section>
     <section>
         <h2>Blog</h2>
         <input type ="text" id=""blogTitle" value=""My Blog">
         <br><br>
-        <textarea id=""blogContent"  rows=""5">
-            Today i started building my personal portfolio website using Html,css and Javascript.
-            I also learned how to push my code to github.This is my blog post in myportfolio project.
+        <textarea id="blogContent"  rows="5">
+        Today i started building my personal portfolio website using Html,css and Javascript.I also learned how to push my code to github.This is my blog post in myportfolio project.
         </textarea>
         <br><br>
         <button onclick=""addPost()">Add Post<button</button>
         <div id="posts"></div>
     </section>
-
     <section>
-        <h2>Contact Me</h2>
+        <h2>Contact</h2>
+        <p>Name: MOUNISHA SHAIK</p>
+
         <p>Email: mounisha.shaik21@email.com</p>
+
+        <p>Github:https://github.com/mounishashaik21</p>
+
+        <p>linkedIn: https://www.linkedin.com/in/mounisha-shaik-4823b2284</p>
+
         <p>Phone: 9381316123</p>
-       
+        <form>
+            
+            <button type="submit">Send Message</button>
+        </form>
     </section>
-
     <button onclick="showMessage()">Click Me</button>
-
     <script src="script.js"></script>
-
 </body>
 </html>
