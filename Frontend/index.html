@@ -2,25 +2,25 @@
 <html>
 <head>
     <title>MOUNISHA Portfolio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="stylesheet" href="style.css">   
 </head>
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#blog">Blog</a>
-    <a href="#contact">Contact</a>
-</nav>
 <body>
     <header>
         <h1>MOUNISHA Portfolio</h1>
         <p>Aspiring web Developer</p>
     </header>
+    <nav>
+    <a href="#about">About</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+    </nav>
     <section>
         <h2>About Me</h2>
         <p>
-            I am learning Web Development. I know HTML, CSS, JavaScript and GitHub.
-            I am passionate about building websites and improving my coding skills.
+            Hello! I'm Mounisha Shaik.Currently I'm learning web development.I am practicing HTML, CSS, JavaScript and GitHub by building projects.I'm passionate to become a full stack developer.
         </p>  
     </section>
     <section>
@@ -34,40 +34,42 @@
     </section>
     <section>
         <h2>My Projects</h2>
-        <ul>
+        <div class="project-card">
             <li>Portfolio Website</li>
-            <li>Login Page Design</li>
-            <li>Simple Calculator</li>
-        </ul>      
+            <p>Full stack blog system.</p>
+        </div>     
     </section>
-    <section>
+    <section id="blog">
         <h2>Blog</h2>
-        <input type ="text" id=""blogTitle" value=""My Blog">
-        <br><br>
-        <textarea id="blogContent"  rows="5">
-        Today i started building my personal portfolio website using Html,css and Javascript.I also learned how to push my code to github.This is my blog post in myportfolio project.
-        </textarea>
-        <br><br>
-        <button onclick=""addPost()">Add Post<button</button>
+        <input type="text" id="title" placeholder="Blog Title"><br>
+
+        <textarea id="content" placeholder="Blog Content"></textarea><br>
+
+        <input type="text" id="category" placeholder="Category"><br>
+
+        <button id="postBtn" onclick="createPost()">Add Post</button>
+        
+        <p id="loading" style="display:none;">Loading posts...</p>
+        
         <div id="posts"></div>
     </section>
     <section>
         <h2>Contact</h2>
-        <p>Name: MOUNISHA SHAIK</p>
+        <input type="text" id="name" placeholder="Your Name">
 
-        <p>Email: mounisha.shaik21@email.com</p>
+        <input type="email" id="email" placeholder="Your Email">
 
-        <p>Github:https://github.com/mounishashaik21</p>
+        <textarea id="message" placeholder="Your Message"></textarea>
 
-        <p>linkedIn: https://www.linkedin.com/in/mounisha-shaik-4823b2284</p>
-
-        <p>Phone: 9381316123</p>
-        <form>
-            
-            <button type="submit">Send Message</button>
-        </form>
+        <button onclick="sendMessage()">Send Message</button>
     </section>
+    <footer>
+    <p>© 2026 Mounisha | Web Developer</p>
+    <p>
+    <a href="https://github.com/mounishashaik21">GitHub</a>
+    </p>
+    </footer>
     <button onclick="showMessage()">Click Me</button>
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
